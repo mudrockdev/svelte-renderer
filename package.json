@@ -1,5 +1,5 @@
 {
-	"name": "svelte-renderer",
+	"name": "@mudrock/svelte-renderer",
 	"version": "0.0.1",
 	"description": "Render Svelte 5 components in React, Vue, Preact and Solid via Svelte custom renderers",
 	"license": "MIT",
@@ -20,6 +20,9 @@
 		"!dist/**/*.test.*",
 		"!dist/**/*.spec.*"
 	],
+	"publishConfig": {
+		"access": "public"
+	},
 	"type": "module",
 	"sideEffects": [
 		"**/*.css"

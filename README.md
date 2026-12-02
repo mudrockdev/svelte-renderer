@@ -1,4 +1,4 @@
-# svelte-renderer
+# @mudrock/svelte-renderer
 
 > 🚧 **In early development.** Not ready for use yet. The API below is the goal, not what's published today.
 
