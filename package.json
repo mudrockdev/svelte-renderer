@@ -1,8 +1,19 @@
 {
 	"name": "svelte-renderer",
 	"version": "0.0.1",
+	"description": "Render Svelte 5 components in React, Vue, Preact and Solid via Svelte custom renderers",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/mudrockdev/svelte-renderer.git"
+	},
 	"keywords": [
-		"svelte"
+		"svelte",
+		"react",
+		"vue",
+		"preact",
+		"solid",
+		"custom-renderer"
 	],
 	"files": [
 		"dist",
@@ -53,6 +64,6 @@
 		"vite": "^8.3.8"
 	},
 	"peerDependencies": {
-		"svelte": "^5.0.0"
+		"svelte": "^5.59.0"
 	}
 }
